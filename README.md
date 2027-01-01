@@ -1,2 +1,0 @@
-# Ritam-Parui
-test
